@@ -5,6 +5,8 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "huggingface-hub>=1.1.2",
+    "ipywidgets>=8.1.8",
     "notebook>=7.4.7",
     "numpy>=2.3.4",
     "supervision>=0.26.1",
